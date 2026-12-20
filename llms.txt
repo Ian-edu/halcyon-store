@@ -1,0 +1,29 @@
+# HALCYON 宁和
+
+> A walk-in 3D web store for everyday pantry foods and drinks. Prices in Singapore dollars (S$). Orders are placed on WhatsApp, where the store confirms payment and delivery directly with the customer.
+
+- 3D store: https://ian-edu.github.io/halcyon-store/
+- Text product list and FAQ: https://ian-edu.github.io/halcyon-store/shop.html
+- Order or ask: https://wa.me/6586874794
+
+## Products
+
+- Brown Rice Mee Suah (糙米面线), Wellmark, 250 g, S$ 4.90: Made from natural brown rice and unbleached wheat flour, with no preservatives or artificial colouring. Lovely in noodle soup, or with chicken broth and vegetables.
+- Brown Rice Noodles (糙米拉面), Wellmark, 250 g, S$ 4.90: Brown rice noodles with no preservatives or artificial colouring. Serve them in soup or tossed dry.
+- Dry Scallop Congee (上等干贝粥), Chu Zhen 厨珍, 250 g, S$ 12.80: A family recipe that cooks in 20 minutes. Each pack makes about 6 servings, with no MSG.
+- Mushroom Seasoning (香菇颗粒调味料), Wellmark, 250 g, S$ 8.80: A mushroom seasoning with no MSG and 0% cholesterol. Add a little to soups, stir-fries and noodles.
+- Premium Black Sesame Powder (特级黑芝麻粉), Wellmark, 300 g, S$ 12.80: 100% pure black sesame, freeze-dried to keep its aroma. Non-GMO, with no added sugar, flavouring or preservatives. Drink it, or use it in cakes and biscuits.
+- Oat Coffee (燕麦咖啡), Wellmark, 30 g × 10 sachets, S$ 12.80: 100% Arabica coffee with oats for a toasty aroma. No creamer, flavouring or refined sugar added. 10 sachets per box.
+- Season Brown Rice Beverage (四神糙米饮品), EL, 25 g × 18 sachets, S$ 16.00: A traditional si shen recipe with poria, lotus seed, euryale seed, barley, brown rice and Chinese yam. Just add hot water. 18 sachets per box.
+- Niello Black Grains & Beans (黑色谷粮饮品), EL, 30 g × 18 sachets, S$ 18.00: Made from organic black beans and black grains, rich and smooth. 18 sachets per box.
+- Misai Kucing Tea (猫须草茶), Purigene, 20 tea bags, S$ 18.00: 100% misai kucing (cat’s whiskers), suitable for vegetarians. No additives, preservatives or colouring, and 0% sugar. 20 tea bags per box.
+- Puri Gold with Honey (黄金姜醋（蜂蜜）), Purigene, 750 ml, S$ 55.00: A traditional mix of ginger, lemon, garlic, natural honey, apple and apple cider vinegar, rich in turmeric.
+- Puri Gold Sachets (黄金姜醋随身包), Purigene, 25 ml × 20 sachets, S$ 40.00: The same recipe as the bottle in 20 handy 25 ml sachets, easy to take with you.
+
+## FAQ
+
+- How do I order? Add what you like to your bag, in the 3D store or the list view, then tap "Order on WhatsApp". The message opens already filled in with your items and total. Tap send, and the store confirms payment and delivery with you directly on WhatsApp.
+- Do I have to walk through the 3D store? No. Tap "Browse as a list" on the first screen to see every product as a simple list. This page also lists every product.
+- What currency are the prices in? All prices are in Singapore dollars (S$).
+- Can I ask about a product before ordering? Yes. Open any product and tap "Ask on WhatsApp" to send us a question about it.
+- Which languages does the store support? English and Simplified Chinese. Switch with the 中文 / EN button at the top.
