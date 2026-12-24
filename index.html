@@ -11,16 +11,16 @@
 <meta property="og:title" content="HALCYON 宁和 | Walk-in Store 3D 网店">
 <meta property="og:description" content="HALCYON 宁和 walk-in 3D store: brown rice noodles, black sesame, oat coffee, grain drinks, herbal tea and Puri Gold. Prices in S$, order on WhatsApp. 走进宁和 3D 网店，WhatsApp 下单。">
 <meta property="og:url" content="https://ian-edu.github.io/halcyon-store/">
-<meta property="og:image" content="https://ian-edu.github.io/halcyon-store/og.jpg">
+<meta property="og:image" content="https://d2ol7oe51mr4n9.cloudfront.net/user_3L2B5LaRKzLyjdnNZS3YEd9o5ez/530f2002-43b9-4ac9-b17e-b846798d0790.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_SG"><meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="HALCYON 宁和 | Walk-in Store 3D 网店">
 <meta name="twitter:description" content="HALCYON 宁和 walk-in 3D store: brown rice noodles, black sesame, oat coffee, grain drinks, herbal tea and Puri Gold. Prices in S$, order on WhatsApp. 走进宁和 3D 网店，WhatsApp 下单。">
-<meta name="twitter:image" content="https://ian-edu.github.io/halcyon-store/og.jpg">
+<meta name="twitter:image" content="https://d2ol7oe51mr4n9.cloudfront.net/user_3L2B5LaRKzLyjdnNZS3YEd9o5ez/530f2002-43b9-4ac9-b17e-b846798d0790.jpg">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="alternate" href="https://ian-edu.github.io/halcyon-store/shop.html" title="Product list (text)">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ian-edu.github.io/halcyon-store/#org", "name": "HALCYON", "alternateName": ["宁和", "HALCYON 宁和"], "url": "https://ian-edu.github.io/halcyon-store/", "logo": "https://ian-edu.github.io/halcyon-store/og.jpg", "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "url": "https://wa.me/6586874794", "availableLanguage": ["English", "Chinese"]}}, {"@type": "WebSite", "@id": "https://ian-edu.github.io/halcyon-store/#site", "url": "https://ian-edu.github.io/halcyon-store/", "name": "HALCYON 宁和", "inLanguage": ["en", "zh-Hans"], "publisher": {"@id": "https://ian-edu.github.io/halcyon-store/#org"}}, {"@type": "OnlineStore", "@id": "https://ian-edu.github.io/halcyon-store/#store", "name": "HALCYON 宁和", "url": "https://ian-edu.github.io/halcyon-store/", "currenciesAccepted": "SGD", "parentOrganization": {"@id": "https://ian-edu.github.io/halcyon-store/#org"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Products", "url": "https://ian-edu.github.io/halcyon-store/shop.html"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ian-edu.github.io/halcyon-store/#org", "name": "HALCYON", "alternateName": ["宁和", "HALCYON 宁和"], "url": "https://ian-edu.github.io/halcyon-store/", "logo": "https://d2ol7oe51mr4n9.cloudfront.net/user_3L2B5LaRKzLyjdnNZS3YEd9o5ez/530f2002-43b9-4ac9-b17e-b846798d0790.jpg", "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "url": "https://wa.me/6586874794", "availableLanguage": ["English", "Chinese"]}}, {"@type": "WebSite", "@id": "https://ian-edu.github.io/halcyon-store/#site", "url": "https://ian-edu.github.io/halcyon-store/", "name": "HALCYON 宁和", "inLanguage": ["en", "zh-Hans"], "publisher": {"@id": "https://ian-edu.github.io/halcyon-store/#org"}}, {"@type": "OnlineStore", "@id": "https://ian-edu.github.io/halcyon-store/#store", "name": "HALCYON 宁和", "url": "https://ian-edu.github.io/halcyon-store/", "currenciesAccepted": "SGD", "parentOrganization": {"@id": "https://ian-edu.github.io/halcyon-store/#org"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Products", "url": "https://ian-edu.github.io/halcyon-store/shop.html"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -219,6 +219,8 @@ html[lang^="zh"] #coach li{letter-spacing:.08em}
 html[lang^="zh"] #panel .menu li{letter-spacing:.06em}
 #panel .menu li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:#C9A45C}
 #panel .menu small{display:block;margin-top:6px;font-size:11px;opacity:.6;letter-spacing:.04em}
+body.arriving #stick,body.arriving #chips,body.arriving #hint{opacity:0;pointer-events:none}
+#stick,#chips{transition:opacity .6s}
 #toast{position:fixed;z-index:60;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translate(-50%,-8px);background:var(--paper);color:var(--ink);padding:10px 18px;font-size:13px;letter-spacing:.06em;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
@@ -1162,7 +1164,7 @@ function frame(t){
   if(document.hidden||document.body.classList.contains('listing'))return;
   perf.acc+=dt;perf.n++;if(perf.acc>2.5){var fps=perf.n/perf.acc;perf.acc=0;perf.n=0;if(fps<42&&PR>1){PR=Math.max(1,PR-.25);renderer.setPixelRatio(PR);size()}}
   if(glide){glide.t+=dt;var k=Math.min(glide.t/glide.dur,1),e=ease(k);
-    cam.x=glide.fx+(glide.tx-glide.fx)*e;cam.z=glide.fz+(glide.tz-glide.fz)*e;cam.yaw=glide.fy+(glide.ty-glide.fy)*e;cam.pitch=glide.fp+(glide.tp-glide.fp)*e;
+    cam.x=glide.fx+(glide.tx-glide.fx)*e;cam.z=glide.fz+(glide.tz-glide.fz)*e;cam.yaw=glide.fy+(glide.ty-glide.fy)*e;cam.pitch=glide.fp+(glide.tp-glide.fp)*e;if(glide.fov0){camera.fov=glide.fov0+((camera.aspect<.8?78:66)-glide.fov0)*e;camera.updateProjectionMatrix()}
     if(k>=1){var d=glide.done;glide=null;if(d)d()}}
   else if(!locked){
     var f=(keys.KeyW||keys.ArrowUp?1:0)-(keys.KeyS||keys.ArrowDown?1:0)-joy.y,s=(keys.KeyD?1:0)-(keys.KeyA?1:0)+joy.x,tr=(keys.ArrowLeft?1:0)-(keys.ArrowRight?1:0);
@@ -1182,10 +1184,10 @@ function frame(t){
 function start(skip){
   $('#intro').classList.add('gone');
   if(skip){cam.x=0;cam.z=6.4;locked=false;showWelcome();return}
-  cam.x=0;cam.z=STREET.Z+6.5;cam.yaw=0;cam.pitch=.1;glide=null;
-  glideTo(0,6.4,0,0,4.8,function(){locked=false;document.querySelector('.chip').classList.add('on');setTimeout(hideHint,9000);showWelcome()});
+  cam.x=0;cam.z=STREET.Z+6.5;cam.yaw=0;cam.pitch=.1;glide=null;document.body.classList.add('arriving');
+  glideTo(0,6.4,0,0,5.2,function(){document.body.classList.remove('arriving');size();locked=false;document.querySelector('.chip').classList.add('on');setTimeout(hideHint,9000);showWelcome()});
 }
-$('#enterBtn').onclick=function(){start(false)};
+$('#enterBtn').onclick=function(){start(false);if(glide&&camera.aspect<.8){glide.fov0=92;camera.fov=92;camera.updateProjectionMatrix()}};
 requestAnimationFrame(frame);
 {
   var b=$('#enterBtn');b.disabled=false;b.dataset.i18n='enter';b.textContent=T('enter');
